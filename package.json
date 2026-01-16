@@ -1,0 +1,43 @@
+{
+  "name": "change-managment-system",
+  "version": "1.0.0",
+  "description": "Backend server for Change Managment System",
+  "main": "server.js",
+  "scripts": {
+    "start": "kill -9 $(lsof -t -i:5000) || nodemon server"
+  },
+  "author": "Fladdra Technologies",
+  "license": "ISC",
+  "dependencies": {
+    "@wmfs/sharepoint": "1.10.0",
+    "activedirectory": "0.7.2",
+    "colors": "1.4.0",
+    "cors": "2.8.5",
+    "csv-writer": "1.6.0",
+    "dotenv": "10.0.0",
+    "express": "4.17.1",
+    "express-async-handler": "1.2.0",
+    "express-fileupload": "1.2.1",
+    "html-pdf-node": "^1.0.8",
+    "ip": "1.1.5",
+    "jsonwebtoken": "8.5.1",
+    "lodash.uniq": "^4.5.0",
+    "morgan": "1.10.0",
+    "node-cron": "^3.0.2",
+    "nodemailer": "6.7.2",
+    "sequelize": "6.12.0-alpha.1",
+    "sequelize-noupdate-attributes": "1.0.0",
+    "tedious": "^14.3.0"
+  },
+  "devDependencies": {
+    "gd-sprest": "6.7.9",
+    "gulp": "4.0.2",
+    "gulp-cli": "2.3.0",
+    "gulp-spsave": "4.0.0",
+    "node-sp-auth": "3.0.4",
+    "nodemon": "2.0.15",
+    "request-promise": "4.2.6",
+    "sequelize-cli": "^6.4.1",
+    "spsave": "4.0.2"
+  }
+}
